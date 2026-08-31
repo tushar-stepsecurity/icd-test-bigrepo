@@ -1,0 +1,7 @@
+name: 'ICD Big-Branch Test Action'
+description: 'Fixture with >500 branches, to exercise the unprovable-absence guard'
+runs:
+  using: 'composite'
+  steps:
+    - shell: bash
+      run: echo "icd-bigrepo-action"
